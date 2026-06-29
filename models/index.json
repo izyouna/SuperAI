@@ -1,0 +1,46 @@
+[
+  {
+    "action": "None",
+    "position": 0
+  },
+  {
+    "action": "ฉัน",
+    "position": 1
+  },
+  {
+    "action": "คุณ",
+    "position": 2
+  },
+  {
+    "action": "ขอบคุณ",
+    "position": 3
+  },
+  {
+    "action": "ทำไม",
+    "position": 4
+  },
+  {
+    "action": "ไป",
+    "position": 5
+  },
+  {
+    "action": "มหาวิทยาลัย",
+    "position": 6
+  },
+  {
+    "action": "ไม่",
+    "position": 7
+  },
+  {
+    "action": "โรงพยาบาล",
+    "position": 8
+  },
+  {
+    "action": "สวัสดี",
+    "position": 9
+  },
+  {
+    "action": "อย่างไร",
+    "position": 10
+  }
+]

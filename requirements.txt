@@ -1,0 +1,8 @@
+tensorflow==2.19.0
+opencv-python==4.12.0.88
+mediapipe==0.10.14
+scikit-learn==1.7.1
+matplotlib==3.10.3
+google-genai==1.33.0
+python-dotenv==1.1.1
+tqdm==4.67.1
